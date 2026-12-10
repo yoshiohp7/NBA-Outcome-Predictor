@@ -172,7 +172,7 @@ class GamePredictor:
             'home_details': h_details, 'away_details': a_details,
             'skipped': h_skipped + a_skipped,
             'home_out': list(home_out), 'away_out': list(away_out), 'out_sources': sources,
-            'stale_warning': (f"Latest data is {stale_days} days old; rolling stats may not reflect "
-                              f"current rosters. Re-run ingest.py and data_pipeline.py.")
+            'stale_warning': (f"Los datos tienen {stale_days} días; las estadísticas recientes pueden no reflejar "
+                              f"los planteles actuales. Vuelve a ejecutar ingest.py and data_pipeline.py.")
                              if stale_days > 14 else None,
         }

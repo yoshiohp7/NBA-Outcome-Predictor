@@ -22,11 +22,11 @@ TEAM_COLORS = {
 LIGHT_BADGES = {'SAS'}   # light team color: dark text
 
 FEATURE_LABELS = {
-    'ELO_DIFF': 'Elo rating', 'CORE_INJURY_DIFF': 'Injuries', 'PLUS_MINUS_DIFF': 'Recent point margin',
-    'WIN_STREAK_DIFF': 'Wins in last 5', 'REST_DIFF': 'Rest days', 'B2B_DIFF': 'Back-to-back',
-    'TRAVEL_DIFF': 'Travel distance', 'TZ_SHIFT_DIFF': 'Time zones crossed', 'EFG_DIFF': 'Shooting (eFG%)',
-    'TOV_PCT_DIFF': 'Turnovers', 'ORB_PCT_DIFF': 'Offensive rebounding', 'FT_RATE_DIFF': 'Free-throw rate',
-    'PACE_DIFF': 'Pace', 'DEF_RATING_DIFF': 'Defense (pts allowed /100)',
+    'ELO_DIFF': 'Rating Elo', 'CORE_INJURY_DIFF': 'Lesiones', 'PLUS_MINUS_DIFF': 'Margen reciente',
+    'WIN_STREAK_DIFF': 'Victorias en los últimos 5', 'REST_DIFF': 'Días de descanso', 'B2B_DIFF': 'Juegos seguidos',
+    'TRAVEL_DIFF': 'Distancia de viaje', 'TZ_SHIFT_DIFF': 'Zonas horarias cruzadas', 'EFG_DIFF': 'Tiro (eFG%)',
+    'TOV_PCT_DIFF': 'Pérdidas', 'ORB_PCT_DIFF': 'Rebotes ofensivos', 'FT_RATE_DIFF': 'Tiros libres',
+    'PACE_DIFF': 'Ritmo', 'DEF_RATING_DIFF': 'Defensa (pts permitidos /100)',
 }
 
 
