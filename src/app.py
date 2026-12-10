@@ -245,8 +245,7 @@ def probability_card(g):
       <div class="cv-prob-cell"><div class="cv-prob-label">Diferencia del modelo</div>
         <div class="cv-prob-val" style="color:#8fbcf3">{ui.esc(g['SPREAD_TEXT'])}</div></div>
       <div class="cv-prob-cell"><div class="cv-prob-label">Diferencia de Kalshi</div>
-        <div class="cv-prob-val" style="color:#f19a75">{ui.esc(g.get('MARKET_SPREAD_TEXT') or 'n/a')}</div></div>
-      {actual}
+        <div class="cv-prob-val" style="color:#f19a75">{ui.esc(g.get('MARKET_SPREAD_TEXT') or 'n/a')}</div></div>{actual}
     </div>"""
         if g.get('TOSS_UP'):
             cells += ('<div class="cv-small" style="margin-top:8px">⚠ La probabilidad y la diferencia apuntan a '
