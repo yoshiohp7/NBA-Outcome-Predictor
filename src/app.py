@@ -401,7 +401,7 @@ def upcoming_card(mode, current_date, all_dates):
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FULL_REFRESH_STEPS = [
-    ('Downloading new games from stats.nba.com', 'src/ingest.py'),
+    ('Downloading new games from ESPN', 'backfill_espn.py'),
     ('Rebuilding features', 'src/data_pipeline.py'),
     ('Retraining and re-running the walk-forward evaluation', 'src/train.py'),
     ('Archiving the latest injury report', 'src/injury_reports.py'),
